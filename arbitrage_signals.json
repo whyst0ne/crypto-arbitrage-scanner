@@ -1,32 +1,12 @@
 [
   {
-    "timestamp": "2026-12-14 14:47:48",
-    "pair": "BTC/USDT",
-    "buy_exchange": "kraken",
-    "buy_price": 46720.9,
-    "sell_exchange": "bitget",
-    "sell_price": 46839.38,
-    "gross_spread_pct": 0.254,
-    "net_profit_pct": 0.054
-  },
-  {
-    "timestamp": "2026-12-14 14:47:48",
-    "pair": "ETH/USDT",
-    "buy_exchange": "kraken",
-    "buy_price": 1453.82,
-    "sell_exchange": "bitget",
-    "sell_price": 1458.41,
-    "gross_spread_pct": 0.316,
-    "net_profit_pct": 0.116
-  },
-  {
-    "timestamp": "2026-12-14 14:47:48",
-    "pair": "SOL/USDT",
-    "buy_exchange": "kraken",
-    "buy_price": 57.4,
-    "sell_exchange": "bitget",
-    "sell_price": 57.69,
-    "gross_spread_pct": 0.505,
-    "net_profit_pct": 0.305
+    "timestamp": "2026-12-21 00:19:54",
+    "pair": "XRP/USDT",
+    "buy_exchange": "bitget",
+    "buy_price": 0.7748,
+    "sell_exchange": "kucoin",
+    "sell_price": 0.777,
+    "gross_spread_pct": 0.284,
+    "net_profit_pct": 0.084
   }
 ]
