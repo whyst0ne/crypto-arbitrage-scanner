@@ -1,12 +1,22 @@
 [
   {
-    "timestamp": "2026-12-22 18:11:39",
+    "timestamp": "2026-12-22 23:29:17",
+    "pair": "ETH/USDT",
+    "buy_exchange": "bitget",
+    "buy_price": 1549.89,
+    "sell_exchange": "kraken",
+    "sell_price": 1554.41,
+    "gross_spread_pct": 0.292,
+    "net_profit_pct": 0.092
+  },
+  {
+    "timestamp": "2026-12-22 23:29:17",
     "pair": "DOGE/USDT",
-    "buy_exchange": "kraken",
-    "buy_price": 0.04746,
+    "buy_exchange": "bitget",
+    "buy_price": 0.05102,
     "sell_exchange": "kucoin",
-    "sell_price": 0.04813,
-    "gross_spread_pct": 1.412,
-    "net_profit_pct": 1.212
+    "sell_price": 0.05163,
+    "gross_spread_pct": 1.196,
+    "net_profit_pct": 0.996
   }
 ]
