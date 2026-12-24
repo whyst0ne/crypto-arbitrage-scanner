@@ -1,12 +1,12 @@
 [
   {
-    "timestamp": "2026-12-23 23:26:52",
+    "timestamp": "2026-12-24 03:39:13",
     "pair": "DOGE/USDT",
     "buy_exchange": "gate",
-    "buy_price": 0.04976,
+    "buy_price": 0.0498,
     "sell_exchange": "kucoin",
-    "sell_price": 0.05,
-    "gross_spread_pct": 0.482,
-    "net_profit_pct": 0.282
+    "sell_price": 0.05028,
+    "gross_spread_pct": 0.964,
+    "net_profit_pct": 0.764
   }
 ]
